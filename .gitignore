@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdatad/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+Package.pins
+# Package.resolved は基本コミット推奨
+
+# CocoaPods（使っている場合のみ）
+Pods/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
